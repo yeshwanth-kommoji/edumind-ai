@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In – EduMind AI</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+</head>
+<body>
+  <main class="auth-shell">
+    <section class="auth-card">
+      <div class="auth-header">
+        <a class="brand" href="/">
+          <span class="brand-mark">E</span>
+          <span>EduMind AI</span>
+        </a>
+        <span class="badge badge-phase">Phase 1</span>
+      </div>
+
+      <h1 style="margin: 0 0 0.25rem; font-size: 1.4rem;">Welcome to EduMind AI</h1>
+      <p class="card-subtitle">Sign in or register to access your Faculty or Student workspace.</p>
+
+      <div id="auth-status-alert" class="alert alert-info hidden" role="status"></div>
+
+      <!-- Firebase Auth Panel -->
+      <div id="firebase-auth-panel">
+        <div class="auth-tabs" role="tablist">
+          <button type="button" id="tab-signin" class="auth-tab active">Sign In</button>
+          <button type="button" id="tab-signup" class="auth-tab">Register</button>
+        </div>
+
+        <form id="auth-form">
+          <div id="name-group" class="form-group hidden">
+            <label class="form-label" for="auth-name">Full Name</label>
+            <input id="auth-name" class="form-input" type="text" placeholder="e.g. Prof. Ananya Rao" />
+          </div>
+
+          <div id="role-group" class="form-group hidden">
+            <span class="form-label">Select Your Role</span>
+            <div class="role-picker">
+              <label class="role-option">
+                <input type="radio" name="role" value="faculty" />
+                <strong>Faculty</strong>
+                <span style="font-size: 0.78rem; color: var(--text-secondary);">Upload &amp; analyse classes</span>
+              </label>
+              <label class="role-option selected">
+                <input type="radio" name="role" value="student" checked />
+                <strong>Student</strong>
+                <span style="font-size: 0.78rem; color: var(--text-secondary);">Learn &amp; practise gaps</span>
+              </label>
+            </div>
+          </div>
+
+          <div id="student-id-group" class="form-group hidden">
+            <label class="form-label" for="auth-student-id">Synthetic Student ID (Optional)</label>
+            <input id="auth-student-id" class="form-input" type="text" placeholder="e.g. S001" />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="auth-email">Email Address</label>
+            <input id="auth-email" class="form-input" type="email" required placeholder="name@institution.edu" />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="auth-password">Password</label>
+            <input id="auth-password" class="form-input" type="password" required minlength="6" placeholder="••••••••" />
+          </div>
+
+          <button id="auth-submit-btn" type="submit" class="btn btn-primary btn-full">Sign In with Email</button>
+        </form>
+
+        <div class="divider">or</div>
+
+        <button id="google-signin-btn" type="button" class="btn btn-secondary btn-full">
+          Continue with Google
+        </button>
+      </div>
+
+      <!-- Profile Role Completion (First-time Google Sign-In) -->
+      <div id="profile-completion-panel" class="hidden">
+        <form id="profile-completion-form">
+          <div class="form-group">
+            <label class="form-label" for="profile-name">Full Name</label>
+            <input id="profile-name" class="form-input" type="text" required />
+          </div>
+
+          <div id="profile-role-group" class="form-group">
+            <span class="form-label">Account Role</span>
+            <div class="role-picker">
+              <label class="role-option">
+                <input type="radio" name="role" value="faculty" />
+                <strong>Faculty</strong>
+                <span style="font-size: 0.78rem; color: var(--text-secondary);">Class insights</span>
+              </label>
+              <label class="role-option selected">
+                <input type="radio" name="role" value="student" checked />
+                <strong>Student</strong>
+                <span style="font-size: 0.78rem; color: var(--text-secondary);">Personalised practice</span>
+              </label>
+            </div>
+          </div>
+
+          <div id="profile-student-id-group" class="form-group">
+            <label class="form-label" for="profile-student-id">Synthetic Student ID (Optional)</label>
+            <input id="profile-student-id" class="form-input" type="text" placeholder="e.g. S001" />
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Complete Profile &amp; Continue</button>
+        </form>
+      </div>
+
+      <!-- Local Dev Mode Panel (Shown ONLY when EDUMIND_DEV_AUTH=true and Firebase isn't configured) -->
+      <div id="dev-auth-panel" class="hidden">
+        <div class="cta-row" style="margin-bottom: 1rem;">
+          <button id="dev-preset-faculty" type="button" class="btn btn-primary" style="flex: 1;">
+            Quick Demo: Faculty
+          </button>
+          <button id="dev-preset-student" type="button" class="btn btn-accent" style="flex: 1;">
+            Quick Demo: Student (S001)
+          </button>
+        </div>
+
+        <div class="divider">or sign in manually</div>
+
+        <form id="dev-login-form">
+          <div class="form-group">
+            <label class="form-label" for="dev-name">Full Name</label>
+            <input id="dev-name" class="form-input" type="text" required value="Prof. Ananya Rao" />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="dev-email">Email</label>
+            <input id="dev-email" class="form-input" type="email" required value="faculty@edumind.demo" />
+          </div>
+
+          <div id="dev-role-group" class="form-group">
+            <span class="form-label">Role</span>
+            <div class="role-picker">
+              <label class="role-option selected">
+                <input type="radio" name="role" value="faculty" checked />
+                <strong>Faculty</strong>
+                <span style="font-size: 0.78rem; color: var(--text-secondary);">Faculty Dashboard</span>
+              </label>
+              <label class="role-option">
+                <input type="radio" name="role" value="student" />
+                <strong>Student</strong>
+                <span style="font-size: 0.78rem; color: var(--text-secondary);">Student Dashboard</span>
+              </label>
+            </div>
+          </div>
+
+          <div id="dev-student-id-group" class="form-group hidden">
+            <label class="form-label" for="dev-student-id">Synthetic Student ID</label>
+            <input id="dev-student-id" class="form-input" type="text" placeholder="S001" value="S001" />
+          </div>
+
+          <button type="submit" class="btn btn-secondary btn-full">Enter Local Dev Session</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Official Firebase Web SDK (compat) for Email/Password & Google Sign-In -->
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/firebase-config.js"></script>
+  <script src="/js/auth.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => window.EduMindAuth.initLoginPage());
+  </script>
+</body>
+</html>

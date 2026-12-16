@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faculty Overview – EduMind AI</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/dashboard.css" />
+</head>
+<body data-page="overview">
+  <div class="dashboard-layout">
+    <aside id="sidebar" class="sidebar" aria-label="Faculty Navigation">
+      <a class="brand" href="/">
+        <span class="brand-mark">E</span>
+        <span>EduMind AI</span>
+      </a>
+      <div><span class="badge badge-faculty">Faculty Workspace</span></div>
+      <nav class="sidebar-nav">
+        <a class="nav-item active" href="/faculty/dashboard.html">Overview</a>
+        <a class="nav-item" href="/faculty/upload.html">Assessment Upload</a>
+        <a class="nav-item" href="/faculty/analytics.html">Class Analytics</a>
+        <a class="nav-item" href="/faculty/learning-gaps.html">Learning Gaps</a>
+        <a class="nav-item" href="/faculty/error-analysis.html">Recurring Errors</a>
+        <a class="nav-item" href="/faculty/ai-insights.html">Gemini AI Insights</a>
+      </nav>
+      <div class="sidebar-footer">EduMind AI · Faculty Portal</div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Toggle Menu">☰</button>
+          <h1 style="margin: 0; font-size: 1.15rem;">Faculty Overview</h1>
+          <span id="auth-mode-badge" class="badge badge-phase">Verifying...</span>
+        </div>
+        <div class="user-chip">
+          <div class="user-meta">
+            <div id="user-name" class="user-name">Loading...</div>
+            <div id="user-email" class="user-email"></div>
+          </div>
+          <button id="signout-btn" type="button" class="btn btn-secondary">Sign Out</button>
+        </div>
+      </header>
+
+      <main class="content-wrap">
+        <div class="kpi-grid">
+          <article class="kpi-card">
+            <div class="kpi-label">Total Students</div>
+            <div id="kpi-students" class="kpi-value">0</div>
+            <div class="kpi-note">Across uploaded assessments</div>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-label">Total Assessments</div>
+            <div id="kpi-assessments" class="kpi-value">0</div>
+            <div class="kpi-note">Stored in Firestore &amp; Storage</div>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-label">Overall Class Accuracy</div>
+            <div id="kpi-accuracy" class="kpi-value">--%</div>
+            <div class="kpi-note">Server-verified deterministic score</div>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-label">Weak Concepts (&lt;50%)</div>
+            <div id="kpi-weak" class="kpi-value">0</div>
+            <div class="kpi-note">Latest uploaded assessment</div>
+          </article>
+        </div>
+
+        <div class="two-col-grid">
+          <article class="card">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
+              <h2 class="card-title" style="margin:0;">Latest Concept Accuracy</h2>
+              <a class="btn btn-primary btn-sm" href="/faculty/upload.html">Upload CSV</a>
+            </div>
+            <div id="overview-concept-chart"></div>
+          </article>
+
+          <article class="card">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
+              <h2 class="card-title" style="margin:0;">Recent Assessment Activity</h2>
+              <a class="btn btn-secondary btn-sm" href="/faculty/learning-gaps.html">View Gaps</a>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Assessment</th>
+                    <th>Class</th>
+                    <th>Students</th>
+                    <th>Accuracy</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="recent-assessments-body"></tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/firebase-config.js"></script>
+  <script src="/js/auth.js"></script>
+  <script src="/js/charts.js"></script>
+  <script src="/js/faculty.js"></script>
+</body>
+</html>

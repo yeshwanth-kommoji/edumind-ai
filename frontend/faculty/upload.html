@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Assessment Upload – EduMind AI</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/dashboard.css" />
+</head>
+<body data-page="upload">
+  <div class="dashboard-layout">
+    <aside id="sidebar" class="sidebar" aria-label="Faculty Navigation">
+      <a class="brand" href="/">
+        <span class="brand-mark">E</span>
+        <span>EduMind AI</span>
+      </a>
+      <div><span class="badge badge-faculty">Faculty Workspace</span></div>
+      <nav class="sidebar-nav">
+        <a class="nav-item" href="/faculty/dashboard.html">Overview</a>
+        <a class="nav-item active" href="/faculty/upload.html">Assessment Upload</a>
+        <a class="nav-item" href="/faculty/analytics.html">Class Analytics</a>
+        <a class="nav-item" href="/faculty/learning-gaps.html">Learning Gaps</a>
+        <a class="nav-item" href="/faculty/error-analysis.html">Recurring Errors</a>
+        <a class="nav-item" href="/faculty/ai-insights.html">Gemini AI Insights</a>
+      </nav>
+      <div class="sidebar-footer">EduMind AI · Faculty Portal</div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Toggle Menu">☰</button>
+          <h1 style="margin: 0; font-size: 1.15rem;">Assessment Upload &amp; History</h1>
+          <span id="auth-mode-badge" class="badge badge-phase">Verifying...</span>
+        </div>
+        <div class="user-chip">
+          <div class="user-meta">
+            <div id="user-name" class="user-name">Loading...</div>
+            <div id="user-email" class="user-email"></div>
+          </div>
+          <button id="signout-btn" type="button" class="btn btn-secondary">Sign Out</button>
+        </div>
+      </header>
+
+      <main class="content-wrap">
+        <article class="card">
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.75rem; margin-bottom:0.75rem;">
+            <div>
+              <h2 class="card-title" style="margin:0;">Upload Assessment CSV</h2>
+              <p class="card-subtitle" style="margin:0.2rem 0 0;">
+                Required columns: <code>student_id, question_id, concept, question, submitted_answer, correct_answer, is_correct, assessment_id</code>
+              </p>
+            </div>
+            <button id="upload-sample-btn" type="button" class="btn btn-accent">
+              Upload Sample DBMS CSV (25 Students)
+            </button>
+          </div>
+
+          <div id="upload-status" class="alert hidden" role="status"></div>
+
+          <form id="csv-upload-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="assessment-title">Assessment Title</label>
+                <input id="assessment-title" class="form-input" type="text" required value="DBMS Assessment 1" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="assessment-class">Class ID</label>
+                <input id="assessment-class" class="form-input" type="text" required value="DBMS-101" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="assessment-id-input">Override Assessment ID (Optional)</label>
+                <input id="assessment-id-input" class="form-input" type="text" placeholder="Uses CSV assessment_id if blank" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="csv-file-input">Assessment CSV File</label>
+              <input id="csv-file-input" class="form-input" type="file" accept=".csv,text/csv" />
+            </div>
+
+            <button id="upload-submit-btn" type="submit" class="btn btn-primary">Validate, Store &amp; Analyse CSV</button>
+          </form>
+        </article>
+
+        <article class="card">
+          <h2 class="card-title">Assessment History</h2>
+          <p class="card-subtitle">Previously uploaded assessments with server-verified accuracy.</p>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Title</th>
+                  <th>Class</th>
+                  <th>Students</th>
+                  <th>Questions</th>
+                  <th>Accuracy</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="history-table-body"></tbody>
+            </table>
+          </div>
+        </article>
+      </main>
+    </div>
+  </div>
+
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/firebase-config.js"></script>
+  <script src="/js/auth.js"></script>
+  <script src="/js/charts.js"></script>
+  <script src="/js/faculty.js"></script>
+</body>
+</html>

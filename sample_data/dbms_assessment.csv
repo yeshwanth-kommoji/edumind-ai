@@ -1,0 +1,301 @@
+student_id,question_id,concept,question,submitted_answer,correct_answer,is_correct,assessment_id
+S001,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,INNER JOIN,INNER JOIN,true,DBMS01
+S001,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,LEFT JOIN,LEFT JOIN,true,DBMS01
+S001,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Atomic values,Atomic values,true,DBMS01
+S001,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Transitive dependency,Transitive dependency,true,DBMS01
+S001,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Relationship,Relationship,true,DBMS01
+S001,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Composite attribute,Composite attribute,true,DBMS01
+S001,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Isolation,Isolation,true,DBMS01
+S001,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Durability,Durability,true,DBMS01
+S001,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,B+ Tree,B+ Tree,true,DBMS01
+S001,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Slower write operations,Slower write operations,true,DBMS01
+S001,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Selection (sigma),Selection (sigma),true,DBMS01
+S001,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Projection (pi),Projection (pi),true,DBMS01
+S002,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,INNER JOIN,INNER JOIN,true,DBMS01
+S002,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,LEFT JOIN,LEFT JOIN,true,DBMS01
+S002,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Atomic values,Atomic values,true,DBMS01
+S002,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Transitive dependency,Transitive dependency,true,DBMS01
+S002,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Relationship,Relationship,true,DBMS01
+S002,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Composite attribute,Composite attribute,true,DBMS01
+S002,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Isolation,Isolation,true,DBMS01
+S002,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Durability,Durability,true,DBMS01
+S002,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,B+ Tree,B+ Tree,true,DBMS01
+S002,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Slower write operations,Slower write operations,true,DBMS01
+S002,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Selection (sigma),Selection (sigma),true,DBMS01
+S002,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Projection (pi),Projection (pi),true,DBMS01
+S003,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,INNER JOIN,INNER JOIN,true,DBMS01
+S003,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,LEFT JOIN,LEFT JOIN,true,DBMS01
+S003,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Atomic values,Atomic values,true,DBMS01
+S003,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Transitive dependency,Transitive dependency,true,DBMS01
+S003,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Relationship,Relationship,true,DBMS01
+S003,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Composite attribute,Composite attribute,true,DBMS01
+S003,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Isolation,Isolation,true,DBMS01
+S003,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Durability,Durability,true,DBMS01
+S003,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,B+ Tree,B+ Tree,true,DBMS01
+S003,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Slower write operations,Slower write operations,true,DBMS01
+S003,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Selection (sigma),Selection (sigma),true,DBMS01
+S003,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Projection (pi),Projection (pi),true,DBMS01
+S004,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,INNER JOIN,INNER JOIN,true,DBMS01
+S004,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,LEFT JOIN,LEFT JOIN,true,DBMS01
+S004,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Atomic values,Atomic values,true,DBMS01
+S004,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Transitive dependency,Transitive dependency,true,DBMS01
+S004,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Relationship,Relationship,true,DBMS01
+S004,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Composite attribute,Composite attribute,true,DBMS01
+S004,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Isolation,Isolation,true,DBMS01
+S004,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Durability,Durability,true,DBMS01
+S004,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,B+ Tree,B+ Tree,true,DBMS01
+S004,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Slower write operations,Slower write operations,true,DBMS01
+S004,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Selection (sigma),Selection (sigma),true,DBMS01
+S004,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Projection (pi),Projection (pi),true,DBMS01
+S005,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,INNER JOIN,INNER JOIN,true,DBMS01
+S005,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,LEFT JOIN,LEFT JOIN,true,DBMS01
+S005,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Atomic values,Atomic values,true,DBMS01
+S005,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Transitive dependency,Transitive dependency,true,DBMS01
+S005,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Relationship,Relationship,true,DBMS01
+S005,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Composite attribute,Composite attribute,true,DBMS01
+S005,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Isolation,Isolation,true,DBMS01
+S005,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Durability,Durability,true,DBMS01
+S005,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,B+ Tree,B+ Tree,true,DBMS01
+S005,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Slower write operations,Slower write operations,true,DBMS01
+S005,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Selection (sigma),Selection (sigma),true,DBMS01
+S005,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Projection (pi),Projection (pi),true,DBMS01
+S006,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,INNER JOIN,INNER JOIN,true,DBMS01
+S006,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,LEFT JOIN,LEFT JOIN,true,DBMS01
+S006,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Atomic values,Atomic values,true,DBMS01
+S006,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Transitive dependency,Transitive dependency,true,DBMS01
+S006,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Relationship,Relationship,true,DBMS01
+S006,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Composite attribute,Composite attribute,true,DBMS01
+S006,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Isolation,Isolation,true,DBMS01
+S006,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Durability,Durability,true,DBMS01
+S006,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,B+ Tree,B+ Tree,true,DBMS01
+S006,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Slower write operations,Slower write operations,true,DBMS01
+S006,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Selection (sigma),Selection (sigma),true,DBMS01
+S006,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Projection (pi),Projection (pi),true,DBMS01
+S007,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,INNER JOIN,INNER JOIN,true,DBMS01
+S007,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,LEFT JOIN,LEFT JOIN,true,DBMS01
+S007,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Atomic values,Atomic values,true,DBMS01
+S007,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Transitive dependency,Transitive dependency,true,DBMS01
+S007,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Relationship,Relationship,true,DBMS01
+S007,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Composite attribute,Composite attribute,true,DBMS01
+S007,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Isolation,Isolation,true,DBMS01
+S007,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Durability,Durability,true,DBMS01
+S007,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,B+ Tree,B+ Tree,true,DBMS01
+S007,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Slower write operations,Slower write operations,true,DBMS01
+S007,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Selection (sigma),Selection (sigma),true,DBMS01
+S007,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Projection (pi),Projection (pi),true,DBMS01
+S008,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,INNER JOIN,INNER JOIN,true,DBMS01
+S008,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,LEFT JOIN,LEFT JOIN,true,DBMS01
+S008,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Atomic values,Atomic values,true,DBMS01
+S008,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Transitive dependency,Transitive dependency,true,DBMS01
+S008,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Relationship,Relationship,true,DBMS01
+S008,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Composite attribute,Composite attribute,true,DBMS01
+S008,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Isolation,Isolation,true,DBMS01
+S008,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Durability,Durability,true,DBMS01
+S008,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,B+ Tree,B+ Tree,true,DBMS01
+S008,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Slower write operations,Slower write operations,true,DBMS01
+S008,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Selection (sigma),Selection (sigma),true,DBMS01
+S008,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Projection (pi),Projection (pi),true,DBMS01
+S009,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,LEFT JOIN,INNER JOIN,false,DBMS01
+S009,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,INNER JOIN,LEFT JOIN,false,DBMS01
+S009,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Atomic values,Atomic values,true,DBMS01
+S009,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Transitive dependency,Transitive dependency,true,DBMS01
+S009,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Relationship,Relationship,true,DBMS01
+S009,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Composite attribute,Composite attribute,true,DBMS01
+S009,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Isolation,Isolation,true,DBMS01
+S009,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Durability,Durability,true,DBMS01
+S009,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,B+ Tree,B+ Tree,true,DBMS01
+S009,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Slower write operations,Slower write operations,true,DBMS01
+S009,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Selection (sigma),Selection (sigma),true,DBMS01
+S009,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Projection (pi),Projection (pi),true,DBMS01
+S010,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,LEFT JOIN,INNER JOIN,false,DBMS01
+S010,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,INNER JOIN,LEFT JOIN,false,DBMS01
+S010,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Atomic values,Atomic values,true,DBMS01
+S010,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Transitive dependency,Transitive dependency,true,DBMS01
+S010,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Relationship,Relationship,true,DBMS01
+S010,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Composite attribute,Composite attribute,true,DBMS01
+S010,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Isolation,Isolation,true,DBMS01
+S010,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Durability,Durability,true,DBMS01
+S010,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,B+ Tree,B+ Tree,true,DBMS01
+S010,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Slower write operations,Slower write operations,true,DBMS01
+S010,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Selection (sigma),Selection (sigma),true,DBMS01
+S010,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Projection (pi),Projection (pi),true,DBMS01
+S011,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,LEFT JOIN,INNER JOIN,false,DBMS01
+S011,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,INNER JOIN,LEFT JOIN,false,DBMS01
+S011,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Atomic values,Atomic values,true,DBMS01
+S011,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Transitive dependency,Transitive dependency,true,DBMS01
+S011,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Relationship,Relationship,true,DBMS01
+S011,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Composite attribute,Composite attribute,true,DBMS01
+S011,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Atomicity,Isolation,false,DBMS01
+S011,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Durability,Durability,true,DBMS01
+S011,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,B+ Tree,B+ Tree,true,DBMS01
+S011,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Slower write operations,Slower write operations,true,DBMS01
+S011,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Selection (sigma),Selection (sigma),true,DBMS01
+S011,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Projection (pi),Projection (pi),true,DBMS01
+S012,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,LEFT JOIN,INNER JOIN,false,DBMS01
+S012,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,INNER JOIN,LEFT JOIN,false,DBMS01
+S012,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Atomic values,Atomic values,true,DBMS01
+S012,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Transitive dependency,Transitive dependency,true,DBMS01
+S012,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Relationship,Relationship,true,DBMS01
+S012,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Composite attribute,Composite attribute,true,DBMS01
+S012,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Atomicity,Isolation,false,DBMS01
+S012,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Durability,Durability,true,DBMS01
+S012,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,B+ Tree,B+ Tree,true,DBMS01
+S012,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Slower write operations,Slower write operations,true,DBMS01
+S012,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Selection (sigma),Selection (sigma),true,DBMS01
+S012,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Projection (pi),Projection (pi),true,DBMS01
+S013,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,LEFT JOIN,INNER JOIN,false,DBMS01
+S013,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,INNER JOIN,LEFT JOIN,false,DBMS01
+S013,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Atomic values,Atomic values,true,DBMS01
+S013,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Transitive dependency,Transitive dependency,true,DBMS01
+S013,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Relationship,Relationship,true,DBMS01
+S013,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Composite attribute,Composite attribute,true,DBMS01
+S013,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Atomicity,Isolation,false,DBMS01
+S013,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Atomicity,Durability,false,DBMS01
+S013,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,B+ Tree,B+ Tree,true,DBMS01
+S013,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Slower write operations,Slower write operations,true,DBMS01
+S013,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Selection (sigma),Selection (sigma),true,DBMS01
+S013,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Projection (pi),Projection (pi),true,DBMS01
+S014,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,LEFT JOIN,INNER JOIN,false,DBMS01
+S014,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,INNER JOIN,LEFT JOIN,false,DBMS01
+S014,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Atomic values,Atomic values,true,DBMS01
+S014,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Transitive dependency,Transitive dependency,true,DBMS01
+S014,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Relationship,Relationship,true,DBMS01
+S014,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Composite attribute,Composite attribute,true,DBMS01
+S014,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Atomicity,Isolation,false,DBMS01
+S014,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Atomicity,Durability,false,DBMS01
+S014,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,B+ Tree,B+ Tree,true,DBMS01
+S014,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Slower write operations,Slower write operations,true,DBMS01
+S014,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Selection (sigma),Selection (sigma),true,DBMS01
+S014,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Projection (pi),Projection (pi),true,DBMS01
+S015,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,LEFT JOIN,INNER JOIN,false,DBMS01
+S015,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,INNER JOIN,LEFT JOIN,false,DBMS01
+S015,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Atomic values,Atomic values,true,DBMS01
+S015,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Transitive dependency,Transitive dependency,true,DBMS01
+S015,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Relationship,Relationship,true,DBMS01
+S015,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Composite attribute,Composite attribute,true,DBMS01
+S015,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Atomicity,Isolation,false,DBMS01
+S015,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Atomicity,Durability,false,DBMS01
+S015,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,B+ Tree,B+ Tree,true,DBMS01
+S015,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Slower SELECT queries,Slower write operations,false,DBMS01
+S015,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Selection (sigma),Selection (sigma),true,DBMS01
+S015,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Projection (pi),Projection (pi),true,DBMS01
+S016,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,RIGHT JOIN,INNER JOIN,false,DBMS01
+S016,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,CROSS JOIN,LEFT JOIN,false,DBMS01
+S016,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Atomic values,Atomic values,true,DBMS01
+S016,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Transitive dependency,Transitive dependency,true,DBMS01
+S016,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Relationship,Relationship,true,DBMS01
+S016,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Composite attribute,Composite attribute,true,DBMS01
+S016,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Durability,Isolation,false,DBMS01
+S016,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Isolation,Durability,false,DBMS01
+S016,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,B+ Tree,B+ Tree,true,DBMS01
+S016,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Loss of normalization,Slower write operations,false,DBMS01
+S016,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Selection (sigma),Selection (sigma),true,DBMS01
+S016,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Projection (pi),Projection (pi),true,DBMS01
+S017,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,LEFT JOIN,INNER JOIN,false,DBMS01
+S017,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,INNER JOIN,LEFT JOIN,false,DBMS01
+S017,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Atomic values,Atomic values,true,DBMS01
+S017,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Transitive dependency,Transitive dependency,true,DBMS01
+S017,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Relationship,Relationship,true,DBMS01
+S017,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Composite attribute,Composite attribute,true,DBMS01
+S017,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Atomicity,Isolation,false,DBMS01
+S017,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Atomicity,Durability,false,DBMS01
+S017,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,Hash Table,B+ Tree,false,DBMS01
+S017,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Slower SELECT queries,Slower write operations,false,DBMS01
+S017,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Selection (sigma),Selection (sigma),true,DBMS01
+S017,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Projection (pi),Projection (pi),true,DBMS01
+S018,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,LEFT JOIN,INNER JOIN,false,DBMS01
+S018,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,INNER JOIN,LEFT JOIN,false,DBMS01
+S018,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Atomic values,Atomic values,true,DBMS01
+S018,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Transitive dependency,Transitive dependency,true,DBMS01
+S018,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Relationship,Relationship,true,DBMS01
+S018,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Composite attribute,Composite attribute,true,DBMS01
+S018,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Atomicity,Isolation,false,DBMS01
+S018,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Atomicity,Durability,false,DBMS01
+S018,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,Hash Table,B+ Tree,false,DBMS01
+S018,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Slower SELECT queries,Slower write operations,false,DBMS01
+S018,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Selection (sigma),Selection (sigma),true,DBMS01
+S018,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Projection (pi),Projection (pi),true,DBMS01
+S019,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,LEFT JOIN,INNER JOIN,false,DBMS01
+S019,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,INNER JOIN,LEFT JOIN,false,DBMS01
+S019,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Atomic values,Atomic values,true,DBMS01
+S019,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Transitive dependency,Transitive dependency,true,DBMS01
+S019,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Relationship,Relationship,true,DBMS01
+S019,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Derived attribute,Composite attribute,false,DBMS01
+S019,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Atomicity,Isolation,false,DBMS01
+S019,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Atomicity,Durability,false,DBMS01
+S019,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,Hash Table,B+ Tree,false,DBMS01
+S019,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Slower SELECT queries,Slower write operations,false,DBMS01
+S019,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Selection (sigma),Selection (sigma),true,DBMS01
+S019,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Projection (pi),Projection (pi),true,DBMS01
+S020,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,FULL OUTER JOIN,INNER JOIN,false,DBMS01
+S020,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,NATURAL JOIN,LEFT JOIN,false,DBMS01
+S020,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Atomic values,Atomic values,true,DBMS01
+S020,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Transitive dependency,Transitive dependency,true,DBMS01
+S020,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Relationship,Relationship,true,DBMS01
+S020,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Key attribute,Composite attribute,false,DBMS01
+S020,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Consistency,Isolation,false,DBMS01
+S020,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Serializability,Durability,false,DBMS01
+S020,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,Binary Heap,B+ Tree,false,DBMS01
+S020,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Duplicate primary keys,Slower write operations,false,DBMS01
+S020,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Selection (sigma),Selection (sigma),true,DBMS01
+S020,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Rename,Projection (pi),false,DBMS01
+S021,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,LEFT JOIN,INNER JOIN,false,DBMS01
+S021,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,INNER JOIN,LEFT JOIN,false,DBMS01
+S021,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Atomic values,Atomic values,true,DBMS01
+S021,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Transitive dependency,Transitive dependency,true,DBMS01
+S021,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Entity,Relationship,false,DBMS01
+S021,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Derived attribute,Composite attribute,false,DBMS01
+S021,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Atomicity,Isolation,false,DBMS01
+S021,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Atomicity,Durability,false,DBMS01
+S021,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,Hash Table,B+ Tree,false,DBMS01
+S021,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Slower SELECT queries,Slower write operations,false,DBMS01
+S021,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Selection (sigma),Selection (sigma),true,DBMS01
+S021,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Selection (sigma),Projection (pi),false,DBMS01
+S022,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,LEFT JOIN,INNER JOIN,false,DBMS01
+S022,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,INNER JOIN,LEFT JOIN,false,DBMS01
+S022,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Atomic values,Atomic values,true,DBMS01
+S022,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Atomic values,Transitive dependency,false,DBMS01
+S022,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Entity,Relationship,false,DBMS01
+S022,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Derived attribute,Composite attribute,false,DBMS01
+S022,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Atomicity,Isolation,false,DBMS01
+S022,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Atomicity,Durability,false,DBMS01
+S022,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,Hash Table,B+ Tree,false,DBMS01
+S022,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Slower SELECT queries,Slower write operations,false,DBMS01
+S022,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Projection (pi),Selection (sigma),false,DBMS01
+S022,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Selection (sigma),Projection (pi),false,DBMS01
+S023,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,LEFT JOIN,INNER JOIN,false,DBMS01
+S023,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,INNER JOIN,LEFT JOIN,false,DBMS01
+S023,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Atomic values,Atomic values,true,DBMS01
+S023,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Atomic values,Transitive dependency,false,DBMS01
+S023,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Entity,Relationship,false,DBMS01
+S023,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Derived attribute,Composite attribute,false,DBMS01
+S023,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Atomicity,Isolation,false,DBMS01
+S023,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Atomicity,Durability,false,DBMS01
+S023,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,Hash Table,B+ Tree,false,DBMS01
+S023,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Slower SELECT queries,Slower write operations,false,DBMS01
+S023,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Projection (pi),Selection (sigma),false,DBMS01
+S023,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Selection (sigma),Projection (pi),false,DBMS01
+S024,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,LEFT JOIN,INNER JOIN,false,DBMS01
+S024,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,INNER JOIN,LEFT JOIN,false,DBMS01
+S024,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Duplicate values,Atomic values,false,DBMS01
+S024,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Atomic values,Transitive dependency,false,DBMS01
+S024,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Entity,Relationship,false,DBMS01
+S024,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Derived attribute,Composite attribute,false,DBMS01
+S024,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Atomicity,Isolation,false,DBMS01
+S024,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Atomicity,Durability,false,DBMS01
+S024,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,Hash Table,B+ Tree,false,DBMS01
+S024,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Slower SELECT queries,Slower write operations,false,DBMS01
+S024,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Projection (pi),Selection (sigma),false,DBMS01
+S024,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Selection (sigma),Projection (pi),false,DBMS01
+S025,Q001,SQL Joins,Which JOIN returns only matching rows from both tables?,LEFT JOIN,INNER JOIN,false,DBMS01
+S025,Q002,SQL Joins,Which JOIN returns all left rows even when right rows have no match?,INNER JOIN,LEFT JOIN,false,DBMS01
+S025,Q003,Normalization,What does First Normal Form (1NF) require for every attribute?,Duplicate values,Atomic values,false,DBMS01
+S025,Q004,Normalization,Which dependency must be removed to satisfy Third Normal Form (3NF)?,Atomic values,Transitive dependency,false,DBMS01
+S025,Q005,ER Diagrams,"In an ER diagram, what does a diamond shape represent?",Entity,Relationship,false,DBMS01
+S025,Q006,ER Diagrams,Which attribute type can be divided into smaller sub-parts like First and Last Name?,Derived attribute,Composite attribute,false,DBMS01
+S025,Q007,Transactions & ACID,Which ACID property ensures concurrent transactions do not interfere with each other?,Atomicity,Isolation,false,DBMS01
+S025,Q008,Transactions & ACID,Which ACID property guarantees committed changes survive a system crash?,Atomicity,Durability,false,DBMS01
+S025,Q009,Indexing,Which balanced tree structure is most commonly used for database range indexes?,Hash Table,B+ Tree,false,DBMS01
+S025,Q010,Indexing,What is the main trade-off of adding multiple secondary indexes on a table?,Slower SELECT queries,Slower write operations,false,DBMS01
+S025,Q011,Relational Algebra,Which relational algebra operator filters rows satisfying a predicate?,Projection (pi),Selection (sigma),false,DBMS01
+S025,Q012,Relational Algebra,Which relational algebra operator selects specific columns from a relation?,Selection (sigma),Projection (pi),false,DBMS01

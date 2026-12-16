@@ -1,0 +1,92 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function userDoc() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data;
+    }
+
+    function hasRole(role) {
+      return isSignedIn() &&
+        exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+        userDoc().role == role;
+    }
+
+    function isFaculty() {
+      return hasRole('faculty');
+    }
+
+    function isStudent() {
+      return hasRole('student');
+    }
+
+    // Users can read their own profile and create it during registration.
+    // Role changes after creation are blocked from client writes.
+    match /users/{uid} {
+      allow read: if isSignedIn() && (request.auth.uid == uid || isFaculty());
+      allow create: if isSignedIn()
+        && request.auth.uid == uid
+        && request.resource.data.uid == uid
+        && request.resource.data.role in ['faculty', 'student'];
+      allow update: if isSignedIn()
+        && request.auth.uid == uid
+        && request.resource.data.role == resource.data.role;
+      allow delete: if false;
+    }
+
+    // Classes belong to their faculty owner
+    match /classes/{classId} {
+      allow read: if isFaculty() && resource.data.faculty_id == request.auth.uid;
+      allow create: if isFaculty() && request.resource.data.faculty_id == request.auth.uid;
+      allow update, delete: if isFaculty() && resource.data.faculty_id == request.auth.uid;
+    }
+
+    // Assessments belong to their faculty owner
+    match /assessments/{assessmentId} {
+      allow read: if isFaculty() && resource.data.faculty_id == request.auth.uid;
+      allow create: if isFaculty() && request.resource.data.faculty_id == request.auth.uid;
+      allow update, delete: if isFaculty() && resource.data.faculty_id == request.auth.uid;
+    }
+
+    // Questions can be read by faculty or signed-in students; written only via backend/faculty
+    match /questions/{questionId} {
+      allow read: if isSignedIn();
+      allow write: if isFaculty();
+    }
+
+    // Student-scoped records: students read/write only their own; faculty can read
+    match /student_results/{resultId} {
+      allow read: if isFaculty() || (isStudent() && resource.data.student_uid == request.auth.uid);
+      allow write: if isFaculty();
+    }
+
+    match /concept_gaps/{gapId} {
+      allow read: if isFaculty() || (isStudent() && resource.data.student_uid == request.auth.uid);
+      allow write: if isFaculty();
+    }
+
+    match /ai_insights/{insightId} {
+      allow read: if isFaculty();
+      allow write: if isFaculty();
+    }
+
+    match /practice_quizzes/{quizId} {
+      allow read: if isFaculty() || (isStudent() && resource.data.student_uid == request.auth.uid);
+      allow write: if isStudent() && request.resource.data.student_uid == request.auth.uid;
+    }
+
+    match /quiz_attempts/{attemptId} {
+      allow read: if isFaculty() || (isStudent() && resource.data.student_uid == request.auth.uid);
+      allow create: if isStudent() && request.resource.data.student_uid == request.auth.uid;
+      allow update, delete: if false;
+    }
+
+    match /progress/{progressId} {
+      allow read: if isFaculty() || (isStudent() && resource.data.student_uid == request.auth.uid);
+      allow write: if isFaculty();
+    }
+  }
+}

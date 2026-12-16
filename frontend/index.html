@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduMind AI – Smart Learning Gap Identification</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark">E</span>
+        <span>EduMind AI</span>
+      </a>
+      <div class="cta-row">
+        <a class="btn btn-secondary" href="/login.html">Sign In</a>
+        <a class="btn btn-primary" href="/login.html">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="hero-badge">Google Cloud · Firebase · Gemini AI</span>
+        <h1>Identify Learning Gaps Early. Personalise Every Step.</h1>
+        <p>
+          EduMind AI pairs deterministic assessment analytics with Gemini reasoning so faculty pinpoint
+          recurring misconceptions and students master weak concepts through targeted practice.
+        </p>
+        <div class="workflow-strip" aria-label="Core Learning Workflow">
+          <span class="workflow-step">1. IDENTIFY</span>
+          <span class="workflow-step">2. ANALYSE</span>
+          <span class="workflow-step">3. EXPLAIN</span>
+          <span class="workflow-step">4. PRACTISE</span>
+          <span class="workflow-step">5. IMPROVE</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="/login.html">Launch Portal Login</a>
+          <a class="btn btn-secondary" href="#roles">Explore Faculty &amp; Student Roles</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title">Phase 1 Foundation Active</h2>
+        <p class="card-subtitle">Role-based authentication and Google Cloud Run single-service architecture.</p>
+        <div class="status-list">
+          <div class="status-row">
+            <span>Backend Service</span>
+            <span class="badge badge-student" id="health-badge">Checking...</span>
+          </div>
+          <div class="status-row">
+            <span>Firebase Authentication</span>
+            <span class="badge badge-phase" id="firebase-badge">Checking...</span>
+          </div>
+          <div class="status-row">
+            <span>Role-Based Access Control</span>
+            <span class="badge badge-faculty">Faculty &amp; Student</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="roles" class="role-grid">
+      <article class="card">
+        <span class="badge badge-faculty">Faculty Portal</span>
+        <h2 class="card-title" style="margin-top: 0.6rem;">Class &amp; Concept Intelligence</h2>
+        <p class="card-subtitle">
+          Upload assessment CSVs, detect weak concepts deterministically, inspect recurring error patterns,
+          and receive Gemini-backed teaching recommendations.
+        </p>
+        <a class="btn btn-primary" href="/login.html">Sign In as Faculty</a>
+      </article>
+
+      <article class="card">
+        <span class="badge badge-student">Student Portal</span>
+        <h2 class="card-title" style="margin-top: 0.6rem;">Targeted Support &amp; Mastery</h2>
+        <p class="card-subtitle">
+          Review your individual learning gaps, study clear concept explanations, attempt targeted
+          practice quizzes, and track measurable improvement.
+        </p>
+        <a class="btn btn-accent" href="/login.html">Sign In as Student</a>
+      </article>
+    </section>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", async () => {
+      const healthBadge = document.getElementById("health-badge");
+      const firebaseBadge = document.getElementById("firebase-badge");
+      try {
+        const health = await window.EduMindAPI.request("/api/health");
+        healthBadge.textContent = health.status === "ok" ? "Online" : "Offline";
+        if (health.firebase_admin_ready && health.firebase_web_configured) {
+          firebaseBadge.textContent = "Configured";
+          firebaseBadge.className = "badge badge-student";
+        } else if (health.dev_auth_enabled) {
+          firebaseBadge.textContent = "Local Dev Mode";
+          firebaseBadge.className = "badge badge-warn";
+        } else {
+          firebaseBadge.textContent = "Setup Required";
+        }
+      } catch {
+        healthBadge.textContent = "Unavailable";
+      }
+    });
+  </script>
+</body>
+</html>

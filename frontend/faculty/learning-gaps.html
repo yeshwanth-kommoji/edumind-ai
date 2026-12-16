@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learning Gaps – EduMind AI</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/dashboard.css" />
+</head>
+<body data-page="learning-gaps">
+  <div class="dashboard-layout">
+    <aside id="sidebar" class="sidebar" aria-label="Faculty Navigation">
+      <a class="brand" href="/">
+        <span class="brand-mark">E</span>
+        <span>EduMind AI</span>
+      </a>
+      <div><span class="badge badge-faculty">Faculty Workspace</span></div>
+      <nav class="sidebar-nav">
+        <a class="nav-item" href="/faculty/dashboard.html">Overview</a>
+        <a class="nav-item" href="/faculty/upload.html">Assessment Upload</a>
+        <a class="nav-item" href="/faculty/analytics.html">Class Analytics</a>
+        <a class="nav-item active" href="/faculty/learning-gaps.html">Learning Gaps</a>
+        <a class="nav-item" href="/faculty/error-analysis.html">Recurring Errors</a>
+        <a class="nav-item" href="/faculty/ai-insights.html">Gemini AI Insights</a>
+      </nav>
+      <div class="sidebar-footer">EduMind AI · Faculty Portal</div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Toggle Menu">☰</button>
+          <h1 style="margin: 0; font-size: 1.15rem;">Learning Gap Identification</h1>
+          <span id="auth-mode-badge" class="badge badge-phase">Verifying...</span>
+        </div>
+        <div class="user-chip">
+          <div class="user-meta">
+            <div id="user-name" class="user-name">Loading...</div>
+            <div id="user-email" class="user-email"></div>
+          </div>
+          <button id="signout-btn" type="button" class="btn btn-secondary">Sign Out</button>
+        </div>
+      </header>
+
+      <main class="content-wrap">
+        <article class="card">
+          <div class="form-row" style="align-items:end;">
+            <div class="form-group" style="margin-bottom:0;">
+              <label class="form-label" for="assessment-select">Select Assessment</label>
+              <select id="assessment-select" class="form-select"></select>
+            </div>
+            <div>
+              <span class="badge badge-weak">0–49%: Weak</span>
+              <span class="badge badge-needs">50–69%: Needs Improvement</span>
+              <span class="badge badge-good">70–84%: Good</span>
+              <span class="badge badge-strong">85–100%: Strong</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="two-col-grid">
+          <article class="card">
+            <h2 class="card-title">Weak Concepts (0–49%)</h2>
+            <p class="card-subtitle">Concepts requiring immediate classroom revision.</p>
+            <div id="weak-concepts-chart"></div>
+          </article>
+
+          <article class="card">
+            <h2 class="card-title">Needs Improvement (50–69%)</h2>
+            <p class="card-subtitle">Concepts that benefit from targeted follow-up drills.</p>
+            <div id="needs-concepts-chart"></div>
+          </article>
+        </div>
+
+        <article class="card">
+          <h2 class="card-title">Students Needing Additional Support</h2>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Student ID</th>
+                  <th>Overall Accuracy</th>
+                  <th>Status</th>
+                  <th>Weak Concepts</th>
+                </tr>
+              </thead>
+              <tbody id="support-students-body"></tbody>
+            </table>
+          </div>
+        </article>
+      </main>
+    </div>
+  </div>
+
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/firebase-config.js"></script>
+  <script src="/js/auth.js"></script>
+  <script src="/js/charts.js"></script>
+  <script src="/js/faculty.js"></script>
+</body>
+</html>

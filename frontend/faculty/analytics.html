@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Class Analytics – EduMind AI</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/dashboard.css" />
+</head>
+<body data-page="analytics">
+  <div class="dashboard-layout">
+    <aside id="sidebar" class="sidebar" aria-label="Faculty Navigation">
+      <a class="brand" href="/">
+        <span class="brand-mark">E</span>
+        <span>EduMind AI</span>
+      </a>
+      <div><span class="badge badge-faculty">Faculty Workspace</span></div>
+      <nav class="sidebar-nav">
+        <a class="nav-item" href="/faculty/dashboard.html">Overview</a>
+        <a class="nav-item" href="/faculty/upload.html">Assessment Upload</a>
+        <a class="nav-item active" href="/faculty/analytics.html">Class Analytics</a>
+        <a class="nav-item" href="/faculty/learning-gaps.html">Learning Gaps</a>
+        <a class="nav-item" href="/faculty/error-analysis.html">Recurring Errors</a>
+        <a class="nav-item" href="/faculty/ai-insights.html">Gemini AI Insights</a>
+      </nav>
+      <div class="sidebar-footer">EduMind AI · Faculty Portal</div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Toggle Menu">☰</button>
+          <h1 style="margin: 0; font-size: 1.15rem;">Class &amp; Student Analytics</h1>
+          <span id="auth-mode-badge" class="badge badge-phase">Verifying...</span>
+        </div>
+        <div class="user-chip">
+          <div class="user-meta">
+            <div id="user-name" class="user-name">Loading...</div>
+            <div id="user-email" class="user-email"></div>
+          </div>
+          <button id="signout-btn" type="button" class="btn btn-secondary">Sign Out</button>
+        </div>
+      </header>
+
+      <main class="content-wrap">
+        <article class="card">
+          <div class="form-group" style="margin-bottom:0;">
+            <label class="form-label" for="assessment-select">Select Assessment</label>
+            <select id="assessment-select" class="form-select"></select>
+          </div>
+        </article>
+
+        <div class="kpi-grid">
+          <article class="kpi-card">
+            <div class="kpi-label">Class Accuracy</div>
+            <div id="cls-accuracy" class="kpi-value">--%</div>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-label">Total Students</div>
+            <div id="cls-students" class="kpi-value">0</div>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-label">Strong Concepts (85%+)</div>
+            <div id="cls-strong" class="kpi-value">0</div>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-label">Weak Concepts (&lt;50%)</div>
+            <div id="cls-weak" class="kpi-value">0</div>
+          </article>
+        </div>
+
+        <article class="card">
+          <h2 class="card-title">Concept-Wise Accuracy</h2>
+          <p class="card-subtitle">Calculated deterministically as (Correct Attempts / Total Attempts) × 100.</p>
+          <div id="concept-chart"></div>
+        </article>
+
+        <article class="card">
+          <h2 class="card-title">Student-Wise Performance</h2>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Student ID</th>
+                  <th>Correct / Total</th>
+                  <th>Accuracy</th>
+                  <th>Mastery</th>
+                  <th>Weak Concepts</th>
+                </tr>
+              </thead>
+              <tbody id="student-metrics-body"></tbody>
+            </table>
+          </div>
+        </article>
+      </main>
+    </div>
+  </div>
+
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/firebase-config.js"></script>
+  <script src="/js/auth.js"></script>
+  <script src="/js/charts.js"></script>
+  <script src="/js/faculty.js"></script>
+</body>
+</html>

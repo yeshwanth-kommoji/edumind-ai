@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Overview – EduMind AI</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/dashboard.css" />
+</head>
+<body class="student-theme" data-page="overview">
+  <div class="dashboard-layout">
+    <aside id="sidebar" class="sidebar" aria-label="Student Navigation">
+      <a class="brand" href="/">
+        <span class="brand-mark" style="background: linear-gradient(135deg, #0f9d58, #34a853);">E</span>
+        <span>EduMind AI</span>
+      </a>
+      <div><span class="badge badge-student">Student Workspace</span></div>
+      <nav class="sidebar-nav">
+        <a class="nav-item active" href="/student/dashboard.html">Overview</a>
+        <a class="nav-item" href="/student/learning-gaps.html">My Learning Gaps</a>
+        <a class="nav-item" href="/student/learn.html">Learn Module</a>
+        <a class="nav-item" href="/student/practice.html">Practice Module</a>
+        <a class="nav-item" href="/student/mistakes.html">Mistake Review</a>
+        <a class="nav-item" href="/student/progress.html">Progress Tracking</a>
+      </nav>
+      <div class="sidebar-footer">EduMind AI · Student Portal</div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Toggle Menu">☰</button>
+          <h1 style="margin: 0; font-size: 1.15rem;">Student Overview</h1>
+          <span id="auth-mode-badge" class="badge badge-phase">Verifying...</span>
+        </div>
+        <div class="user-chip">
+          <div class="user-meta">
+            <div id="user-name" class="user-name">Loading...</div>
+            <div id="user-email" class="user-email"></div>
+          </div>
+          <button id="signout-btn" type="button" class="btn btn-secondary">Sign Out</button>
+        </div>
+      </header>
+
+      <main class="content-wrap">
+        <div class="kpi-grid">
+          <article class="kpi-card">
+            <div class="kpi-label">Overall Performance</div>
+            <div id="stu-overall" class="kpi-value">--%</div>
+            <div class="kpi-note">Across evaluated concepts</div>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-label">Strong Concepts (85%+)</div>
+            <div id="stu-strong" class="kpi-value">0</div>
+            <div class="kpi-note">Mastered topics</div>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-label">Weak Concepts (&lt;50%)</div>
+            <div id="stu-weak" class="kpi-value">0</div>
+            <div class="kpi-note">Priority focus areas</div>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-label">Recent Practice Quizzes</div>
+            <div id="stu-quizzes" class="kpi-value">0</div>
+            <div class="kpi-note">Submitted attempts</div>
+          </article>
+        </div>
+
+        <div class="two-col-grid">
+          <article class="card">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
+              <h2 class="card-title" style="margin:0;">My Concept Mastery</h2>
+              <a class="btn btn-accent btn-sm" href="/student/learning-gaps.html">View Gaps</a>
+            </div>
+            <div id="student-concept-chart"></div>
+          </article>
+
+          <article class="card">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
+              <h2 class="card-title" style="margin:0;">Recent Quiz Attempts</h2>
+              <a class="btn btn-secondary btn-sm" href="/student/practice.html">Start Practice</a>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Concept</th>
+                    <th>Correct</th>
+                    <th>Score</th>
+                    <th>Submitted</th>
+                  </tr>
+                </thead>
+                <tbody id="recent-attempts-body"></tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/firebase-config.js"></script>
+  <script src="/js/auth.js"></script>
+  <script src="/js/charts.js"></script>
+  <script src="/js/student.js"></script>
+</body>
+</html>
